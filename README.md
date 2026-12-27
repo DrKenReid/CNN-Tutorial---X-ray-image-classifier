@@ -14,7 +14,7 @@ A hands-on tutorial implementing a Convolutional Neural Network for classifying 
 | **CNN Architecture** | 3-block CNN (32→64→128 filters) with BatchNormalization, Dropout, Adam optimiser, binary crossentropy |
 | **Training** | EarlyStopping, ReduceLROnPlateau callbacks; model and history saved to Google Drive |
 | **Evaluation** | Accuracy, precision, recall, F1-score, confusion matrix heatmap, ROC curve/AUC with operating-threshold analysis |
-| **Reproducibility** | TensorFlow and NumPy random seeds for consistent results |
+| **Reproducibility** | Python, NumPy and TensorFlow random seeds for repeatable runs (GPU training can still vary a little) |
 
 ## How to Use
 

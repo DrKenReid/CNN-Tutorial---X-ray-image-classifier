@@ -17,13 +17,16 @@ This project runs in Google Colab — no local setup required:
 2. Run all cells
 3. Make your changes
 
-For local development (advanced): the notebook is written Colab-first — it mounts Google Drive and stores data under `/content/`. The Colab-specific cells skip gracefully outside Colab, but you will need a Kaggle API token (the setup cell prompts for it and stores it at `~/.kaggle/access_token`) and to adjust the dataset and model-save paths before running:
+For local development (advanced): the notebook is written Colab-first — it mounts Google Drive and stores data under `/content/`. The Drive mount cell skips itself outside Colab, but you will need a Kaggle API token (the setup cell prompts for it and stores it at `~/.kaggle/access_token`) and to adjust the dataset and model-save paths before running:
 
 ```bash
 git clone https://github.com/DrKenReid/CNN-Tutorial---X-ray-image-classifier.git
-pip install -r requirements.txt
+cd CNN-Tutorial---X-ray-image-classifier
+pip install -r requirements.txt notebook
 jupyter notebook
 ```
+
+The model diagram cell also needs [Graphviz](https://graphviz.org/download/); without it the cell prints a note and carries on.
 
 ## PR Guidelines
 
